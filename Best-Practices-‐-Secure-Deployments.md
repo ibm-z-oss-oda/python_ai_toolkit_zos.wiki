@@ -4,6 +4,7 @@ The security of an open source deployment depends on multiple factors:
 - The security characteristics of the delivery channel for the built content
 - Management of the deployment in the production environment
 
+![security_factors](https://github.com/ibm-z-oss-oda/python_ai_toolkit_zos/assets/18175421/20e80034-1d80-445f-885c-c914690df28a)
 
 
 
