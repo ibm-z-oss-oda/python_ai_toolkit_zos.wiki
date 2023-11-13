@@ -11,7 +11,7 @@ A threat actor may compromise any of the components of the secure environment to
 The open source community is working with government agencies like [CISA](https://www.cisa.gov/) and
 the Linux Foundations' [Open Source Security Foundation](https://openssf.org/) to define security standards for open source communities to follow, with the goal of providing planners and administrators the tools they need to make informed deployment decisions.  While a lot of progress has been made in this area, the amount of information to digest, or ingest into a decision support toolset can be overwhelming.  
 
-IBM and other vendors have begun to act in the role of trusted open source provider to serve as an intermediary between open source communities and corporate enterprises to help manage some of the deployment decision making necessary to remain secure.  It's the goal of this project
+IBM and other vendors have begun to act in the role of trusted open source provider to serve as an intermediary between open source communities and corporate enterprises to help manage some of the deployment decision making necessary to remain secure.  It's the goal of this project to provide users code that has been vetted for known problems, scanned for potential weaknesses, and delivered through a controlled deployment channel.  We also outline some best practices that describe how best to leverage the open source in a way that makes sense in a z/OS environment.
 
 
 Please See [A History of Python Package Management on z/OS](https://github.com/ibm-z-oss-oda/python_ai_toolkit_zos/wiki/A-History-of-Python-Package-Management-on-z-OS)
