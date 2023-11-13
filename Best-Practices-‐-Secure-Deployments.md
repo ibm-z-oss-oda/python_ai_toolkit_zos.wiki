@@ -14,7 +14,8 @@ The Toolkit is an offering that logically resides at the application layer of th
    - A system for requesting enhancements [(pep)](https://peps.python.org/)
    - A style guide that is often mandatory for code submissions [(pep8)](https://peps.python.org/pep-0008/)
    - A rich suite of coding assist tools that supports development and test of new code [e.g. vscode](https://code.visualstudio.com/docs/languages/python)
-This ecosystem has been duplicated by several other open languages, like Go, Node.js, and Rust.  Providing a Python interpreter on z/OS and replacing pip with a fundamentally different package manager will create a large barrier to adoption for this generation of application developers.
+
+This ecosystem has been duplicated by several other open languages, like Go, Node.js, and Rust.  Today's generation of developers and testers have grown up with open languages that provide much more than just a compiler or interpreter.  Replacing pip on z/OS with a fundamentally different package manager will create a large barrier to adoption for the platform.
 - We tried this already.  IBM Open Data Analytics for z/OS (IzODA) contained a Python library of over 250 packages that was managed by SMP/E.  Over its 5 year lifespan we issued approximately 6 service updates to the collection of packages, and this was terribly inadequate.  It was impossible to maintain any version currency with the collection of packages from upstream communities who all released multiple new versions every year.  IzODA was deprecated in early 2023 and the Python component is being replaced by this Toolkit.
 
 
