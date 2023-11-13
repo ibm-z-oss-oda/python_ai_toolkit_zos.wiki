@@ -4,7 +4,7 @@ The security of an open source deployment depends on multiple factors:
 - The security characteristics of the delivery channel for the built content
 - Management of the deployment in the production environment
 
-
+![security factors](/images/security_factors.png)
 
 
 An attacker has opportunities to compromise any of the 
