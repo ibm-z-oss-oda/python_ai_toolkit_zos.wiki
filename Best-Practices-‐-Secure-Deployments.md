@@ -9,8 +9,13 @@ The Toolkit is an offering that logically resides at the application layer of th
 - Users often assemble Python packages into their own runtime environments called 
 [virtual environments](https://docs.python.org/3/library/venv.html).  This requires them to gather packages at specific versions into local groupings that they can use to develop their applications, deploy into test environments, and isolate themselves from other users.  There is no equivalent function supported by the SMP/E tool.
 - The Toolkit is not a monolithic offering, but an aggregation of more than 175 packages that continues to grow over time.  That means there are at least 175 upstream communities working on their code bases and making changes continuously.  New versions of member packages are being generated daily.  While it's not necessary that the Toolkit remains in instantaneous lockstep with these new versions, it does mean that the package management system be capable of updating individual packages rather than treating the Toolkit as a single entity.  SMP/E does not readily support this.
-- User's don't Python code so much as they interact with the entire Python ecosystem.  This not only includes the language itself, but package management with an associated package index [(pypi)](https://pypi.org/), a system for requesting enhancements [(pep)](https://peps.python.org/), a style guide that is often mandatory for code submissions [(pep80](https://peps.python.org/pep-0008/),   
-- We tried this already
+- User's don't write Python code so much as they interact with the entire Python ecosystem.  This ecosystem is made up of several key components:
+   - A package management with an associated package index [(pypi)](https://pypi.org/)
+   - A system for requesting enhancements [(pep)](https://peps.python.org/)
+   - A style guide that is often mandatory for code submissions [(pep8)](https://peps.python.org/pep-0008/)
+   - A rich suite of coding assist tools that supports development and test of new code [e.g. vscode](https://code.visualstudio.com/docs/languages/python)
+This ecosystem has been duplicated by several other open languages, like Go, Node.js, and Rust.  Providing a Python interpreter on z/OS and replacing pip with a fundamentally different package manager will create a large barrier to adoption for this generation of application developers.
+- We tried this already.  IBM Open Data Analytics for z/OS (IzODA) contained a Python library of over 250 packages that was managed by SMP/E.  Over its 5 year lifespan we issued approximately 6 service updates to the collection of packages, and this was terribly inadequate.  It was impossible to maintain any version currency with the collection of packages from upstream communities who all released multiple new versions every year.  IzODA was deprecated in early 2023 and the Python component is being replaced by this Toolkit.
 
 
 
