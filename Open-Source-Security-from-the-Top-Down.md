@@ -13,15 +13,9 @@ the Linux Foundations' [Open Source Security Foundation](https://openssf.org/) t
 
 IBM and other vendors have begun to act in the role of trusted open source provider to serve as an intermediary between open source communities and corporate enterprises to help manage some of the deployment decision making necessary to remain secure.  It's the goal of this project to provide users code that has been vetted for known problems, scanned for potential weaknesses, and delivered through a controlled deployment channel.  We also outline some best practices that describe how best to leverage the open source in a way that makes sense in a z/OS environment.
 
-
-Please See [A History of Python Package Management on z/OS](https://github.com/ibm-z-oss-oda/python_ai_toolkit_zos/wiki/A-History-of-Python-Package-Management-on-z-OS)
-
-## Integration with SPbD Process
-
-## Same Goal, Different Means
-
-## Package Signing and Hashing
-
-## Storing and Curating Content in the Enterprise
-
-## References
+Here are the topics that are key to understanding the security of the Python AI Toolkit for IBM z/OS:
+- [A History of Python Package Management on z/OS](https://github.com/ibm-z-oss-oda/python_ai_toolkit_zos/wiki/A-History-of-Python-Package-Management-on-z-OS)
+- The IBM SPbD Process
+- How the Toolkit is vetted
+- Acquiring the Toolkit
+- Best practices for Toolkit Deployment
